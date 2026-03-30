@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayman Shafique Portfolio</title>
+  <link rel="stylesheet" href="stylr.css" />
+</head>
+<body>
+
+
+  <header>
+    <div class="logo">Ayman Shafique</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section id="home" class="home animate">
+    <div class="home-text">
+      <h1>Hello, I'm Ayman Shafique</h1>
+      <p>
+        I am a motivated web development learner with a vision to turn ideas into interactive digital experiences. My aim is to build impactful websites and grow into a successful developer through consistency and hard work.
+      </p>
+    </div>
+    <div class="home-image">
+      <img src="images/profile.jpg" alt="Ayman Shafique Profile" />
+    </div>
+  </section>
+
+ 
+  <section id="education" class="education animate">
+    <h2>Education</h2>
+    <div class="edu-card">
+      <h3>Bachelor in Software Engineering</h3>
+      <p>University of Lahore</p>
+      <p>Expected Graduation: 2027</p>
+      <p>I am pursuing a degree in Software Engineering, gaining hands-on experience in programming, web development, and system design. I am continuously enhancing my skills to build innovative and efficient digital solutions.</p>
+    </div>
+  </section>
+
+ 
+  <section id="skills" class="skills animate">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">C++</div>
+      <div class="skill">Frontend</div>
+      <div class="skill">Communication skills</div>
+      <div class="skill">Problem Solving</div>
+       <div class="skill">Time Management</div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="projects animate">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Car Showroom Frontend</h3>
+      <p>Designed using Figma. Fully responsive and modern frontend design.</p>
+    </div>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio website showcasing skills, education, and gallery.</p>
+    </div>
+  </section>
+
+  
+  <section id="gallery" class="gallery animate">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/gallery1.jpg" alt="Project 1" />
+      <img src="images/gallery2.jpg" alt="Project 2" />
+    
+    </div>
+  </section>
+
+  
+  <section id="contact" class="contact animate">
+    <h2>Contact Me</h2>
+    <p>Email: <strong>70146443@student.uol.esu.pk</strong></p>
+    <p>Phone: <strong>03168047557</strong></p>
+    <p>LinkedIn: <strong>https://www.linkedin.com/in/ayman-shafique-171461348?utm_source=share_via&utm_content=profile&utm_medium=member_android</strong></p>
+    <p>GitHub: <strong>https://github.com/70146443-collab</strong></p>
+  </section>
+
+  
+  <footer>
+    <p>&copy; 2027 Ayman Shafique. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll('.animate');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('fade-in');
+        }
+      });
+    }, { threshold: 0.1 });
+    sections.forEach(section => observer.observe(section));
+  
+  </script>
+</body>
+</html>
